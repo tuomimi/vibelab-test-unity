@@ -17,3 +17,7 @@ VibeLab 提交测试工程 5：**Unity 导出工程用例**。
 APK 内的 `libgame.so`、`libswappywrapper.so`、`libc++_shared.so` 由平台构建时现场编译（CMake 链路），不入本仓库。
 
 用途：验证 Unity 那一档提交链路——平台只跑 Gradle 打包、不运行 Unity 工具。若原生工程那几套用例全部通过、本用例在 `buildIl2Cpp` 或 IL2CPP 相关步骤失败，问题在平台对 Unity 导出的处理。
+
+## 版本变更
+
+- v1.1 / versionCode 2：同一仓库的第二个 commit，用于 VibeLab「版本更新」用例；构建行为与首版一致
